@@ -24,5 +24,3 @@ A simple and user-friendly Stock Portfolio Tracker that helps users manage and m
 - Portfolio performance charts
 - Data export and import functionality
 
-## License
-This project is open-source and available under the MIT License.
